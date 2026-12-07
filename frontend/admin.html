@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - FixMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">FixMate Admin</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="booking-history.html">Booking History</a>
+    </nav>
+</header>
+
+<section class="page-section">
+
+    <div class="page-container">
+
+        <h1>Admin Dashboard</h1>
+
+        <p>View the booking information saved in this browser.</p>
+
+        <div class="booking-details">
+
+            <h3>Total Bookings</h3>
+
+            <h1 id="totalBookings">0</h1>
+
+        </div>
+
+        <h2>All Customer Bookings</h2>
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Booking ID</th>
+                        <th>Customer Name</th>
+                        <th>Service</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="adminBookings">
+
+                    <tr>
+                        <td colspan="5">Loading bookings...</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p style="margin-top: 20px; color: #64748b;">
+            Note: This is a frontend dashboard preview.
+            Real admin authentication and booking management
+            will be implemented using Django.
+        </p>
+
+        <a href="index.html" class="back-link">← Back to Home</a>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

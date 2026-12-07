@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - FixMate</title>
+    <link rel="stylesheet" href="auth.css">
+    <script src="auth.js" defer></script>
+    
+<body>
+
+    <div class="auth-container">
+
+        <div class="auth-card">
+            <a href="index.html" class="logo">FixMate</a>
+
+            <h1>Welcome Back!</h1>
+            <p class="subtitle">Login to your FixMate account</p>
+
+            <form id="loginForm">
+
+                <label for="loginEmail">Email Address</label>
+                <input type="email" id="loginEmail"
+                    placeholder="Enter your email" required>
+
+                <label for="loginPassword">Password</label>
+                <input type="password" id="loginPassword"
+                    placeholder="Enter your password" required minlength="6">
+
+                <button type="submit">Login</button>
+            
+
+                <p id="loginMessage" class="message"></p>
+
+            </form>
+
+            <p class="switch-link">
+                Don't have an account?
+                <a href="signup.html">Sign Up</a>
+            </p>
+
+            <a href="index.html" class="back-link">← Back to Home</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
